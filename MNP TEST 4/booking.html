@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tidlen - ติดเล่น บอร์ดเกมคาเฟ่ | จองโต๊ะออนไลน์</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html"><span>&#9861;</span> TIDLEN - ติดเล่น บอร์ดเกมคาเฟ่</a>
+            </div>
+            <nav class="menu">
+                <ul>
+                    <li><a href="index.html">หน้าแรก</a></li>
+                    <li><a href="games.html">คลังบอร์ดเกม</a></li>
+                    <li><a href="booking.html" class="active">จองโต๊ะ</a></li>
+                    <li><a href="contact.html">ติดต่อเรา</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <h1>ระบบจองโต๊ะออนไลน์</h1>
+        <p>เลือกวันที่และช่วงเวลาที่ต้องการในปฏิทิน แล้วกรอกข้อมูลเพื่อยืนยันการจอง</p>
+    </div>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="booking-grid">
+                <div class="calendar-box">
+                    <div class="calendar-header">
+                        <button type="button" class="month-nav" id="prevMonth">&lt;</button>
+                        <h3 id="monthTitle">ธันวาคม 2026</h3>
+                        <button type="button" class="month-nav" id="nextMonth">&gt;</button>
+                    </div>
+                    <div class="calendar-weekdays">
+                        <div>อา</div><div>จ</div><div>อ</div><div>พ</div><div>พฤ</div><div>ศ</div><div>ส</div>
+                    </div>
+                    <div class="calendar-days" id="calendarDays"></div>
+
+                    <div class="time-slots-title">เลือกเวลาเริ่มเล่น:</div>
+                    <div class="time-slots" id="timeSlots">
+                        <button type="button" class="time-btn" data-time="11:00">11:00 น.</button>
+                        <button type="button" class="time-btn active" data-time="14:00">14:00 น.</button>
+                        <button type="button" class="time-btn" data-time="16:00">16:00 น.</button>
+                        <button type="button" class="time-btn" data-time="18:00">18:00 น.</button>
+                        <button type="button" class="time-btn" data-time="20:00">20:00 น.</button>
+                        <button type="button" class="time-btn" data-time="21:00">21:00 น.</button>
+                    </div>
+                </div>
+
+                <div class="form-box">
+                    <div class="summary-banner" id="bookingSummary">
+                        วันที่เลือก: 21 ธันวาคม 2026 | เวลา 14:00 น.
+                    </div>
+
+                    <form id="bookingForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>ชื่อผู้จอง *</label>
+                                <input type="text" id="bookName" class="form-control" placeholder="ระบุชื่อเล่นหรือชื่อจริง" required>
+                            </div>
+                            <div class="form-group">
+                                <label>เบอร์โทรศัพท์ *</label>
+                                <input type="tel" id="bookPhone" class="form-control" placeholder="08X-XXX-XXXX" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>โซนโต๊ะที่ต้องการ</label>
+                                <select id="bookZone" class="form-control">
+                                    <option value="Party Zone (โต๊ะรวม)">Party Zone (โต๊ะรวม)</option>
+                                    <option value="VIP Room (ห้องส่วนตัว)">VIP Room (ห้องส่วนตัว)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>จำนวนผู้เล่น (ท่าน) *</label>
+                                <input type="number" id="bookPlayers" class="form-control" value="4" min="1" max="15" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>เกมที่ต้องการล็อกไว้ล่วงหน้า / หมายเหตุเพิ่มเติม</label>
+                            <textarea id="bookNote" class="form-control" rows="3" placeholder="เช่น ขอจองเกม Catan หรือขอโต๊ะใกล้ปลั๊กไฟ"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary" style="width: 100%; font-size: 15px;">ยืนยันการจองโต๊ะ</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Tidlen - ติดเล่น บอร์ดเกมคาเฟ่ (Nakhon Ratchasima). All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tidlen - ติดเล่น บอร์ดเกมคาเฟ่ | ติดต่อเรา</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .social-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .social-link-btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: #1d354f;
+            border: 1px solid #40536a;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 11px 14px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: bold;
+            transition: 0.15s;
+        }
+        .social-link-btn:hover {
+            border-color: #55b4ff;
+            background: #254466;
+            color: #8ce0ff;
+        }
+        .social-link-btn i {
+            font-size: 17px;
+            color: #55b4ff;
+            width: 20px;
+            text-align: center;
+        }
+        .map-section {
+            margin-top: 32px;
+            background: #14283d;
+            border: 1px solid #40536a;
+            border-radius: 12px;
+            padding: 22px;
+        }
+        .map-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .map-frame-wrap {
+            width: 100%;
+            height: 360px;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid #40536a;
+        }
+        .map-frame-wrap iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        @media (max-width: 600px) {
+            .social-grid {
+                grid-template-columns: 1fr;
+            }
+            .map-frame-wrap {
+                height: 280px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html"><span>&#9861;</span> TIDLEN - ติดเล่น บอร์ดเกมคาเฟ่</a>
+            </div>
+            <nav class="menu">
+                <ul>
+                    <li><a href="index.html">หน้าแรก</a></li>
+                    <li><a href="games.html">คลังบอร์ดเกม</a></li>
+                    <li><a href="booking.html">จองโต๊ะ</a></li>
+                    <li><a href="contact.html" class="active">ติดต่อเรา</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <h1>ติดต่อ Tidlen - ติดเล่น บอร์ดเกมคาเฟ่</h1>
+        <p>สอบถามข้อมูลเพิ่มเติม เช็กคิวโต๊ะว่าง หรือดูเส้นทางมาร้านได้ด้านล่าง</p>
+    </div>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="booking-grid">
+                <!-- ฝั่งซ้าย: ข้อมูลการติดต่อและโซเชียลจริงของร้าน -->
+                <div class="form-box">
+                    <h2 class="section-title" style="font-size: 20px;">ช่องทางการติดต่อร้าน</h2>
+                    <div class="blue-line"></div>
+                    <p style="color: #9cb2c9; font-size: 14px; margin-bottom: 18px;">
+                        ทักแชทสอบถามคิวโต๊ะว่าง เช็กเกมในร้าน หรือติดตามข่าวสารกิจกรรมได้ทุกช่องทาง
+                    </p>
+
+                    <div class="form-group">
+                        <strong style="color: #55b4ff; display: block; font-size: 14px; margin-bottom: 4px;">
+                            <i class="fas fa-map-marker-alt"></i> ที่ตั้งร้าน
+                        </strong>
+                        <span style="color: #d0dfee; font-size: 14px;">Tidlen - ติดเล่น บอร์ดเกมคาเฟ่ ต.สุรนารี อ.เมือง จ.นครราชสีมา</span>
+                    </div>
+
+                    <div class="form-group">
+                        <strong style="color: #55b4ff; display: block; font-size: 14px; margin-bottom: 4px;">
+                            <i class="fas fa-clock"></i> เวลาเปิดทำการ
+                        </strong>
+                        <span style="color: #d0dfee; font-size: 14px;">เปิดบริการทุกวัน 11:00 - 23:00 น.</span>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <strong style="color: #55b4ff; display: block; font-size: 14px; margin-bottom: 6px;">
+                            <i class="fas fa-share-alt"></i> โซเชียลมีเดีย &amp; แชทออนไลน์ของร้าน
+                        </strong>
+                        <div class="social-grid">
+                            <a href="https://www.facebook.com/profile.php?id=61574685136323" target="_blank" rel="noopener" class="social-link-btn">
+                                <i class="fab fa-facebook"></i> Tidlen - ติดเล่น บอร์ดเกมคาเฟ่
+                            </a>
+                            <a href="https://www.instagram.com/tidlen_boardgame" target="_blank" rel="noopener" class="social-link-btn">
+                                <i class="fab fa-instagram"></i> @tidlen_boardgame
+                            </a>
+                            <a href="https://line.me/ti/p/~@tidlen_boardgame" target="_blank" rel="noopener" class="social-link-btn">
+                                <i class="fab fa-line"></i> Line: @tidlen_boardgame
+                            </a>
+                            <a href="https://maps.app.goo.gl/E5MCdCLvei2rbY4p8" target="_blank" rel="noopener" class="social-link-btn">
+                                <i class="fas fa-map-pin"></i> ปักหมุด Google Maps
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ฝั่งขวา: ฟอร์มส่งข้อความถึงร้าน -->
+                <div class="form-box">
+                    <h2 class="section-title" style="font-size: 20px;">ส่งข้อความถึงร้าน</h2>
+                    <div class="blue-line"></div>
+
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>ชื่อของคุณ *</label>
+                                <input type="text" id="contactName" class="form-control" placeholder="ระบุชื่อของคุณ" required>
+                            </div>
+                            <div class="form-group">
+                                <label>ช่องทางติดต่อกลับ *</label>
+                                <input type="text" id="contactReply" class="form-control" placeholder="เบอร์โทร / Line ID / IG" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>หัวข้อที่ติดต่อ</label>
+                            <select id="contactTopic" class="form-control">
+                                <option value="สอบถามข้อมูลทั่วไป">สอบถามข้อมูลทั่วไป / ราคาค่าบริการ</option>
+                                <option value="เหมาจัดกิจกรรม / ปาร์ตี้">เหมาโซนจัดกิจกรรม / ปาร์ตี้กลุ่มใหญ่</option>
+                                <option value="แนะนำบอร์ดเกมใหม่">แนะนำบอร์ดเกมที่อยากให้นำเข้าร้าน</option>
+                                <option value="ติชมการบริการ">ติชมการบริการ</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>ข้อความ *</label>
+                            <textarea id="contactMessage" class="form-control" rows="5" placeholder="พิมพ์ข้อความที่ต้องการสอบถาม..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary" style="width: 100%; font-size: 15px;">ส่งข้อความ</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- ส่วนแผนที่ Google Maps -->
+            <div class="map-section">
+                <div class="map-header">
+                    <div>
+                        <h2 class="section-title" style="font-size: 20px; margin-bottom: 4px;">
+                            <i class="fas fa-map-marked-alt"></i> แผนที่การเดินทางมาร้าน Tidlen - ติดเล่น บอร์ดเกมคาเฟ่
+                        </h2>
+                        <p style="color: #9cb2c9; font-size: 13px;">กดปุ่มด้านขวาเพื่อเปิดพิกัดหมุดจริงในแอป Google Maps ได้ทันที</p>
+                    </div>
+                    <a href="https://maps.app.goo.gl/E5MCdCLvei2rbY4p8" target="_blank" rel="noopener" class="btn-primary" style="margin-top: 0;">
+                        <i class="fas fa-directions"></i> เปิดพิกัดจริงใน Google Maps
+                    </a>
+                </div>
+                <div class="map-frame-wrap">
+                    <iframe 
+                        src="https://www.google.com/maps?q=Tidlen+%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%99+%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%84%E0%B8%B2%E0%B9%80%E0%B8%9F%E0%B9%88+Nakhon+Ratchasima&output=embed" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Tidlen - ติดเล่น บอร์ดเกมคาเฟ่ (Nakhon Ratchasima). All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

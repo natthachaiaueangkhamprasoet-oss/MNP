@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tidlen - ติดเล่น บอร์ดเกมคาเฟ่ | คลังบอร์ดเกม</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html"><span>&#9861;</span> TIDLEN - ติดเล่น บอร์ดเกมคาเฟ่</a>
+            </div>
+            <nav class="menu">
+                <ul>
+                    <li><a href="index.html">หน้าแรก</a></li>
+                    <li><a href="games.html" class="active">คลังบอร์ดเกม</a></li>
+                    <li><a href="booking.html">จองโต๊ะ</a></li>
+                    <li><a href="contact.html">ติดต่อเรา</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <h1>คลังบอร์ดเกมทั้งหมดในร้าน</h1>
+        <p>ค้นหาชื่อเกม หรือกรองตามหมวดหมู่ แล้วกด "จองโต๊ะพร้อมเกมนี้" เพื่อล็อกกล่องเกมล่วงหน้า</p>
+    </div>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="filter-bar">
+                <input type="text" id="gameSearch" class="search-input" placeholder="ค้นหาชื่อเกม เช่น Catan, Werewolf, Dixit, Azul, Uno...">
+                <div class="filter-buttons">
+                    <button type="button" class="filter-btn active" data-cat="all">ทั้งหมด</button>
+                    <button type="button" class="filter-btn" data-cat="party">ปาร์ตี้ / บลัฟ</button>
+                    <button type="button" class="filter-btn" data-cat="strategy">วางแผน</button>
+                    <button type="button" class="filter-btn" data-cat="family">ครอบครัว / เล่นง่าย</button>
+                    <button type="button" class="filter-btn" data-cat="coop">ร่วมมือกัน (Co-op)</button>
+                </div>
+            </div>
+
+            <div class="game-count-bar" id="gameCount">กำลังโหลดรายการเกม...</div>
+            <div class="games-grid" id="gamesContainer"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Tidlen - ติดเล่น บอร์ดเกมคาเฟ่ (Nakhon Ratchasima). All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
